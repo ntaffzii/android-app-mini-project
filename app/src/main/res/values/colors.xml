@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- สีน้ำเงินหลัก -->
+    <color name="my_primary">#2196F3</color>          <!-- Blue 500 -->
+    <color name="my_primary_variant">#1976D2</color>  <!-- Blue 700 -->
+    <color name="my_on_primary">#FFFFFF</color>       <!-- ตัวอักษรสีขาวบนพื้นน้ำเงิน -->
+
+    <!-- สีรอง (ถ้าต้องการ) -->
+    <color name="my_secondary">#03A9F4</color>        <!-- Light Blue -->
+    <color name="my_on_secondary">#000000</color>     <!-- ตัวอักษรสีดำบนพื้นสีรอง -->
+</resources>
